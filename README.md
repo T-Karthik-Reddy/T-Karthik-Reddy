@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=t-karthik-reddy&label=Profile%20views&color=0e75b6&style=flat" alt="t-karthik-reddy" /> </p>
 
-- 🌱 I’m currently learning **Web Deployment & Cloud Technologies**
+- 🌱 I’m currently learning **Gen AI**
 
 - 👨‍💻 My Portfolio Website [https://t-karthik-reddy.github.io/my-portfolio/](https://t-karthik-reddy.github.io/my-portfolio/)
 
