@@ -30,9 +30,9 @@ Software Development &amp; AI Engineer (**B.Tech CS '26, Top 10%**) focused on *
 
 | Role | Organization | Period | Key Impact |
 | :--- | :--- | :--- | :--- |
-| **Associate AI Engineer** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Mar&nbsp;2026&nbsp;–&nbsp;Present</code> | Own HIPAA-compliant GenAI document ingestion (months → same-day runs); FastAPI + PostgreSQL/MongoDB/Redis sustaining **sub-200ms** latency across **500K+** simulated requests; LangGraph spec-analysis agent cutting rework by **40%**. |
-| **GenAI Engineer Intern** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Sep&nbsp;2025&nbsp;–&nbsp;Mar&nbsp;2026</code> | Built parallel **Ray + MCTS** rollout workers for Pixel-to-Website generation; **<1s** LLM-as-a-judge evaluation pipeline with dynamic routing; async conflict-detection **RAG** over Qdrant. |
-| **Research Intern** | **NRSC&nbsp;–&nbsp;ISRO**<br /><sub>Hyderabad</sub> | <code>Jun&nbsp;2025&nbsp;–&nbsp;Aug&nbsp;2025</code> | Trained **Vision Transformers** for high-resolution SAR satellite image denoising; converted PyTorch pipelines to FP16 + batched **TensorRT**, cutting GPU VRAM by **40%**. |
+| **Associate AI Engineer** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Mar&nbsp;2026&nbsp;&#8288;–&#8288;&nbsp;Present</code> | Own HIPAA-compliant GenAI document ingestion (months → same-day runs); FastAPI + PostgreSQL/MongoDB/Redis sustaining **sub-200ms** latency across **500K+** simulated requests; LangGraph spec-analysis agent cutting rework by **40%**. |
+| **GenAI Engineer Intern** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Sep&nbsp;2025&nbsp;&#8288;–&#8288;&nbsp;Mar&nbsp;2026</code> | Built parallel **Ray + MCTS** rollout workers for Pixel-to-Website generation; **<1s** LLM-as-a-judge evaluation pipeline with dynamic routing; async conflict-detection **RAG** over Qdrant. |
+| **Research Intern** | **NRSC&nbsp;&#8288;–&#8288;&nbsp;ISRO**<br /><sub>Hyderabad</sub> | <code>Jun&nbsp;2025&nbsp;&#8288;–&#8288;&nbsp;Aug&nbsp;2025</code> | Trained **Vision Transformers** for high-resolution SAR satellite image denoising; converted PyTorch pipelines to FP16 + batched **TensorRT**, cutting GPU VRAM by **40%**. |
 
 <br />
 
