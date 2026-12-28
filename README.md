@@ -8,31 +8,7 @@
 
 <br />
 
-<a href="https://t-karthik-reddy.github.io/my-portfolio/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg" />
-    <img alt="Portfolio" src="./assets/pill-portfolio-dark.svg" height="32" />
-  </picture>
-</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/tkarthikreddy/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" />
-    <img alt="LinkedIn" src="./assets/pill-linkedin-dark.svg" height="32" />
-  </picture>
-</a>&nbsp;&nbsp;<a href="https://leetcode.com/u/T-Karthik-Reddy/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-leetcode-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-leetcode-light.svg" />
-    <img alt="LeetCode" src="./assets/pill-leetcode-dark.svg" height="32" />
-  </picture>
-</a>&nbsp;&nbsp;<a href="mailto:karthikreddytheepi@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" />
-    <img alt="Email" src="./assets/pill-email-dark.svg" height="32" />
-  </picture>
-</a>
+<a href="https://t-karthik-reddy.github.io/my-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg" /><img alt="Portfolio" src="./assets/pill-portfolio-dark.svg" height="32" /></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/tkarthikreddy/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/pill-linkedin-dark.svg" height="32" /></picture></a>&nbsp;&nbsp;<a href="https://leetcode.com/u/T-Karthik-Reddy/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-leetcode-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-leetcode-light.svg" /><img alt="LeetCode" src="./assets/pill-leetcode-dark.svg" height="32" /></picture></a>&nbsp;&nbsp;<a href="mailto:karthikreddytheepi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" /><img alt="Email" src="./assets/pill-email-dark.svg" height="32" /></picture></a>
 
 </div>
 
@@ -54,9 +30,9 @@ Software Development &amp; AI Engineer (**B.Tech CS '26, Top 10%**) focused on *
 
 | Role | Organization | Period | Key Impact |
 | :--- | :--- | :--- | :--- |
-| **Associate AI Engineer** | **Techolution**<br /><sub>Hyderabad</sub> | `Mar 2026 – Present` | Own HIPAA-compliant GenAI document ingestion (months → same-day runs); FastAPI + PostgreSQL/MongoDB/Redis sustaining **sub-200ms** latency across **500K+** simulated requests; LangGraph spec-analysis agent cutting rework by **40%**. |
-| **GenAI Engineer Intern** | **Techolution**<br /><sub>Hyderabad</sub> | `Sep 2025 – Mar 2026` | Built parallel **Ray + MCTS** rollout workers for Pixel-to-Website generation; **<1s** LLM-as-a-judge evaluation pipeline with dynamic routing; async conflict-detection **RAG** over Qdrant. |
-| **Research Intern** | **NRSC – ISRO**<br /><sub>Hyderabad</sub> | `Jun 2025 – Aug 2025` | Trained **Vision Transformers** for high-resolution SAR satellite image denoising; converted PyTorch pipelines to FP16 + batched **TensorRT**, cutting GPU VRAM by **40%**. |
+| **Associate AI Engineer** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Mar&nbsp;2026&nbsp;–&nbsp;Present</code> | Own HIPAA-compliant GenAI document ingestion (months → same-day runs); FastAPI + PostgreSQL/MongoDB/Redis sustaining **sub-200ms** latency across **500K+** simulated requests; LangGraph spec-analysis agent cutting rework by **40%**. |
+| **GenAI Engineer Intern** | **Techolution**<br /><sub>Hyderabad</sub> | <code>Sep&nbsp;2025&nbsp;–&nbsp;Mar&nbsp;2026</code> | Built parallel **Ray + MCTS** rollout workers for Pixel-to-Website generation; **<1s** LLM-as-a-judge evaluation pipeline with dynamic routing; async conflict-detection **RAG** over Qdrant. |
+| **Research Intern** | **NRSC&nbsp;–&nbsp;ISRO**<br /><sub>Hyderabad</sub> | <code>Jun&nbsp;2025&nbsp;–&nbsp;Aug&nbsp;2025</code> | Trained **Vision Transformers** for high-resolution SAR satellite image denoising; converted PyTorch pipelines to FP16 + batched **TensorRT**, cutting GPU VRAM by **40%**. |
 
 <br />
 
@@ -92,26 +68,42 @@ Software Development &amp; AI Engineer (**B.Tech CS '26, Top 10%**) focused on *
 
 ### Technical Stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `C++20` `Java 22` `Rust` `SQL` |
-| **AI &amp; Agents** | `PyTorch` `LangGraph` `RAG` `OpenAI API` `TensorRT` `Ray` `LLM Evaluation` `Multi-Agent Systems` |
-| **Systems &amp; Backend** | `Linux io_uring` `Netty` `gRPC` `FastAPI` `LMAX Disruptor` `Raft` `HNSW` `Concurrency` |
-| **Data &amp; Cloud** | `PostgreSQL` `Redis` `MongoDB` `Qdrant` `LevelDB` `AWS (EC2, S3)` `Google Cloud` `Docker` `CI/CD` |
+<table width="100%">
+  <tr>
+    <th align="left" width="180">Domain</th>
+    <th align="left" width="666">Technologies</th>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><code>Python</code> <code>C++20</code> <code>Java 22</code> <code>Rust</code> <code>SQL</code></td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; Agents</b></td>
+    <td><code>PyTorch</code> <code>LangGraph</code> <code>RAG</code> <code>OpenAI API</code> <code>TensorRT</code> <code>Ray</code> <code>LLM Evaluation</code> <code>Multi-Agent Systems</code></td>
+  </tr>
+  <tr>
+    <td><b>Systems &amp; Backend</b></td>
+    <td><code>Linux io_uring</code> <code>Netty</code> <code>gRPC</code> <code>FastAPI</code> <code>LMAX Disruptor</code> <code>Raft</code> <code>HNSW</code> <code>Concurrency</code></td>
+  </tr>
+  <tr>
+    <td><b>Data &amp; Cloud</b></td>
+    <td><code>PostgreSQL</code> <code>Redis</code> <code>MongoDB</code> <code>Qdrant</code> <code>LevelDB</code> <code>AWS (EC2, S3)</code> <code>Google Cloud</code> <code>Docker</code> <code>CI/CD</code></td>
+  </tr>
+</table>
 
 <br />
 
 ### Credentials &amp; Recognition
 
-<table>
+<table width="100%">
   <tr>
-    <td width="44%" valign="top">
+    <td width="376" valign="top">
       <b>Google Cloud Certifications</b><br /><br />
       · Professional Machine Learning Engineer<br />
       · Professional Cloud Developer<br />
       · Generative AI Leader
     </td>
-    <td width="56%" valign="top">
+    <td width="470" valign="top">
       <b>Achievements &amp; Education</b><br /><br />
       · <b>Winner (1/180)</b> — IBM Qiskit Fall Fest, 2024<br />
       · <b>Technical Excellence (4/440)</b> — Silicon Labs Challenge, 2026<br />
