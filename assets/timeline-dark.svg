@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 212" width="880" height="212" role="img" aria-label="Career and Research Timeline 2022 to 2026">
+  <defs>
+    <linearGradient id="trgrad-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.4"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#D4AF37" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="1"/>
+    </linearGradient>
+    <style>
+      
+  .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+  .sans  { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono  { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .live { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="211" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="20" y="18" width="24" height="2" rx="1" fill="#D4AF37"/>
+  <text x="52" y="23" class="mono" font-size="9.2" font-weight="700" fill="#CBD5E1" letter-spacing="1.1">FLIGHT PATH · 2022 → 2026</text>
+  <text x="860" y="23" text-anchor="end" class="mono" font-size="8.6" font-weight="600" fill="#D4AF37">+ SILICON LABS CHALLENGE 2026 (4/440)</text>
+
+  <!-- Main circuit track -->
+  <line x1="48" y1="100" x2="832" y2="100" stroke="url(#trgrad-dark)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="78" cy="100" r="4.5" fill="#0F172A" stroke="#64748B" stroke-width="2.2"/><line x1="78" y1="108" x2="78" y2="122" stroke="#64748B" stroke-opacity="0.55" stroke-width="1"/><text x="78" y="135" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#64748B">2022–2026</text><text x="78" y="149" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#F8FAFC">Mahindra Ecole</text><text x="78" y="162" text-anchor="middle" class="sans" font-size="9.4" fill="#94A3B8">B.Tech CS · Top 10%</text><text x="78" y="173" text-anchor="middle" class="mono" font-size="8" fill="#64748B">7.8/10 CGPA</text><circle cx="258" cy="100" r="11" fill="#D4AF37" fill-opacity="0.16" class=""/><circle cx="258" cy="100" r="5.5" fill="#0F172A" stroke="#D4AF37" stroke-width="2.2"/><line x1="258" y1="92" x2="258" y2="78" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/><text x="258" y="38" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#D4AF37">NOV 2024</text><text x="258" y="52" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#F8FAFC">IBM Qiskit Fest</text><text x="258" y="65" text-anchor="middle" class="sans" font-size="9.4" fill="#94A3B8">Winner · 1 / 180</text><text x="258" y="76" text-anchor="middle" class="mono" font-size="8" fill="#64748B">Quantum Computing</text><circle cx="438" cy="100" r="4.5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2"/><line x1="438" y1="108" x2="438" y2="122" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/><text x="438" y="135" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#38BDF8">JUN–AUG '25</text><text x="438" y="149" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#F8FAFC">NRSC – ISRO</text><text x="438" y="162" text-anchor="middle" class="sans" font-size="9.4" fill="#94A3B8">Research Intern</text><text x="438" y="173" text-anchor="middle" class="mono" font-size="8" fill="#64748B">ViT · TensorRT -40%</text><circle cx="618" cy="100" r="4.5" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2"/><line x1="618" y1="92" x2="618" y2="78" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/><text x="618" y="38" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#38BDF8">SEP '25–MAR '26</text><text x="618" y="52" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#F8FAFC">Techolution</text><text x="618" y="65" text-anchor="middle" class="sans" font-size="9.4" fill="#94A3B8">GenAI Intern</text><text x="618" y="76" text-anchor="middle" class="mono" font-size="8" fill="#64748B">Ray MCTS · Qdrant</text><circle cx="798" cy="100" r="11" fill="#34D399" fill-opacity="0.16" class="live"/><circle cx="798" cy="100" r="5.5" fill="#0F172A" stroke="#34D399" stroke-width="2.2"/><line x1="798" y1="108" x2="798" y2="122" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/><text x="798" y="135" text-anchor="middle" class="mono" font-size="8.2" font-weight="700" fill="#34D399">MAR '26–NOW</text><text x="798" y="149" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#F8FAFC">Techolution</text><text x="798" y="162" text-anchor="middle" class="sans" font-size="9.4" fill="#94A3B8">Associate AI Eng.</text><text x="798" y="173" text-anchor="middle" class="mono" font-size="8" fill="#64748B">HIPAA · -40% rework</text>
+
+  <!-- GCP cert ribbon at bottom -->
+  <line x1="20" y1="186" x2="860" y2="186" stroke="#162032" stroke-width="1"/>
+  <text x="440" y="202" text-anchor="middle" class="mono" font-size="8.6" fill="#94A3B8" letter-spacing="0.45">
+    GOOGLE CLOUD CERTIFIED  ·  <tspan fill="#D4AF37">◆</tspan>  Professional ML Engineer  ·  <tspan fill="#D4AF37">◆</tspan>  Professional Cloud Developer  ·  <tspan fill="#D4AF37">◆</tspan>  Generative AI Leader
+  </text>
+</svg>
