@@ -1,75 +1,133 @@
-<h1 align="center">Hi 👋, I'm Theepireddy Karthik Reddy</h1>
-<h3 align="center">CSE Student & Full Stack Developer | Exploring ML & Web3</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=t-karthik-reddy&label=Profile%20views&color=0e75b6&style=flat" alt="t-karthik-reddy" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="T Karthik Reddy — Associate AI Engineer and Distributed Systems" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-- 🌱 I’m currently learning **Gen AI**
+<br />
 
-- 👨‍💻 My Portfolio Website [https://t-karthik-reddy.github.io/my-portfolio/](https://t-karthik-reddy.github.io/my-portfolio/)
+<a href="https://t-karthik-reddy.github.io/my-portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-portfolio-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-portfolio-light.svg" />
+    <img alt="Portfolio" src="./assets/pill-portfolio-dark.svg" height="32" />
+  </picture>
+</a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/tkarthikreddy/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-linkedin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-linkedin-light.svg" />
+    <img alt="LinkedIn" src="./assets/pill-linkedin-dark.svg" height="32" />
+  </picture>
+</a>&nbsp;&nbsp;<a href="https://leetcode.com/u/T-Karthik-Reddy/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-leetcode-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-leetcode-light.svg" />
+    <img alt="LeetCode" src="./assets/pill-leetcode-dark.svg" height="32" />
+  </picture>
+</a>&nbsp;&nbsp;<a href="mailto:karthikreddytheepi@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-email-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pill-email-light.svg" />
+    <img alt="Email" src="./assets/pill-email-dark.svg" height="32" />
+  </picture>
+</a>
 
-- 💬 Ask me about **ML algorithms , Web Technologies , Databases**
+</div>
 
-- 📫 How to reach me **karthikreddytheepi@gmail.com**
+<br />
 
-- 📄 Know about my experiences [https://acrobat.adobe.com/id/urn:aaid:sc:AP:77628b8f-6984-4320-8654-0cd10f118ac2](https://acrobat.adobe.com/id/urn:aaid:sc:AP:77628b8f-6984-4320-8654-0cd10f118ac2)
+Software Development &amp; AI Engineer (**B.Tech CS '26, Top 10%**) focused on **production Generative AI systems**, **agentic LLM workflows**, and **low-latency distributed infrastructure** across Python, C++20, Java 22, and Rust. Currently owning healthcare GenAI pipelines and microservices at **Techolution**; previously interned at **NRSC – ISRO** optimizing satellite imagery inference.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/tkarthikreddy21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tkarthikreddy21" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tkarthikreddy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tkarthikreddy" height="30" width="40" /></a>
-<a href="https://instagram.com/karthikreddy2050" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="karthikreddy2050" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/tkarthikreddy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tkarthikreddy" height="30" width="40" /></a>
-</p>
+<br />
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) 
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat-square&logo=latex&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) 
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white) 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=flat-square&logo=gnu-bash&logoColor=white) 
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat-square&logo=windows-terminal&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) 
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white) 
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=.net&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-square&logo=bootstrap&logoColor=white) 
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=flat-square&logo=ejs&logoColor=black) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat-square&logo=npm&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat-square&logo=opencv&logoColor=white) 
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat-square&logo=nodemon&logoColor=%BBDEAD) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) 
-![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) 
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) 
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat-square&logo=jenkins&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) 
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) 
-![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat-square&logo=numpy&logoColor=blue) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat-square&logo=plotly&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) 
-![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) 
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) 
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white) 
-![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat-square&logo=firefox&logoColor=#FF7139) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) 
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmarks-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/benchmarks-light.svg" />
+  <img alt="Systems Benchmarks: 1.64M req/s KV Store, 133.8 ns Broker Enqueue, 2.42M agent transitions/sec, sub-20 ms P99 Hybrid Vector Inference" src="./assets/benchmarks-dark.svg" width="100%" />
+</picture>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=t-karthik-reddy&show_icons=true&locale=en&layout=compact" alt="t-karthik-reddy" /></p>
+<br />
+
+### Experience
+
+| Role | Organization | Period | Key Impact |
+| :--- | :--- | :--- | :--- |
+| **Associate AI Engineer** | **Techolution**<br /><sub>Hyderabad</sub> | `Mar 2026 – Present` | Own HIPAA-compliant GenAI document ingestion (months → same-day runs); FastAPI + PostgreSQL/MongoDB/Redis sustaining **sub-200ms** latency across **500K+** simulated requests; LangGraph spec-analysis agent cutting rework by **40%**. |
+| **GenAI Engineer Intern** | **Techolution**<br /><sub>Hyderabad</sub> | `Sep 2025 – Mar 2026` | Built parallel **Ray + MCTS** rollout workers for Pixel-to-Website generation; **<1s** LLM-as-a-judge evaluation pipeline with dynamic routing; async conflict-detection **RAG** over Qdrant. |
+| **Research Intern** | **NRSC – ISRO**<br /><sub>Hyderabad</sub> | `Jun 2025 – Aug 2025` | Trained **Vision Transformers** for high-resolution SAR satellite image denoising; converted PyTorch pipelines to FP16 + batched **TensorRT**, cutting GPU VRAM by **40%**. |
+
+<br />
+
+### Selected Systems &amp; AI Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[Distributed KV Store](https://github.com/T-Karthik-Reddy/Distributed-KV-Store)** | `C++20` `io_uring` `Raft` `LSM-Tree` | **1.64M req/s** single-node HTTP-pipelined benchmark (`wrk`, 8T/400C, Ubuntu 24.04 Docker); Raft leader election, append-only WAL crash recovery, and Bloom-filtered LSM compaction. |
+| **[Distributed Message Broker](https://github.com/T-Karthik-Reddy/Distributed-Message-Broker)** | `Java 22 FFM` `io_uring` `Netty` `Disruptor` | **>1M ops/s** via Panama FFM zero-copy I/O; **133.8 ns** in-process enqueue latency on arm64 (JMH); zero-GC hot path, custom binary Netty protocol, leader-follower replication. |
+| **[Multi-Agent Engine (Aero)](https://github.com/T-Karthik-Reddy/Multi-Agent-Orhcestrator-Engine)** | `Rust` `Lock-Free` `NSW` `Mach API` | **2.42M transitions/s** on 8-core Apple Silicon; lock-free striped SPSC ring buffers, physical CPU core pinning, and Navigable Small World (NSW) graph task routing. |
+| **Hybrid Vector Inference Engine** | `Python` `C++` `gRPC` `PyTorch` `HNSW` | Partitioned vector-relational shards over gRPC with cache-aware HNSW indexing, dynamic micro-batching, and load shedding at **sub-20 ms P99** latency under spikes. |
+
+<details>
+<summary><b>More public builds &amp; experiments</b></summary>
+<br />
+
+- **[WASM Serverless Runtime](https://github.com/T-Karthik-Reddy/WASM-Serverless-Runtime)** — `Rust · Wasmtime · Cranelift` · Distributed edge-compute sandbox targeting sub-100µs cold starts.
+- **[BioLitRAG](https://github.com/T-Karthik-Reddy/BioLitRAG)** — `Python · LangGraph · Qdrant · PostgreSQL` · Citation-grounded scientific literature &amp; assay informatics platform with audit logs.
+- **[MolScreen](https://github.com/T-Karthik-Reddy/MolScreen)** — `Python · PyTorch · RDKit · FastAPI` · Molecular property prediction pipeline with MC-Dropout calibrated uncertainty.
+- **[ScholarFlow](https://github.com/T-Karthik-Reddy/ScholarFlow)** ([Live Demo](https://scholar-flow-wine.vercel.app)) — `JavaScript · Gemini` · Local-first arXiv reader with PDF chat &amp; paper-to-code implementation.
+- **[MacMint](https://github.com/T-Karthik-Reddy/MacMint)** — `Swift` · Native macOS utility suite with SMC sensor telemetry, fan control, and storage analysis.
+
+</details>
+
+<br />
+
+### Research
+
+> **Say What You Did: Auditing Whether Tool-Using LLM Agents' Explanations Match Their Action Logs** · *Oct 2026*  
+> Automated audit harness across **40 tool-use tasks and 720 runs** (1.7B–9B open-weight models) — finding **~35%** of agent explanations misrepresent logged tool calls and **89%** omit recovered tool failures.
+
+<br />
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` `C++20` `Java 22` `Rust` `SQL` |
+| **AI &amp; Agents** | `PyTorch` `LangGraph` `RAG` `OpenAI API` `TensorRT` `Ray` `LLM Evaluation` `Multi-Agent Systems` |
+| **Systems &amp; Backend** | `Linux io_uring` `Netty` `gRPC` `FastAPI` `LMAX Disruptor` `Raft` `HNSW` `Concurrency` |
+| **Data &amp; Cloud** | `PostgreSQL` `Redis` `MongoDB` `Qdrant` `LevelDB` `AWS (EC2, S3)` `Google Cloud` `Docker` `CI/CD` |
+
+<br />
+
+### Credentials &amp; Recognition
+
+<table>
+  <tr>
+    <td width="44%" valign="top">
+      <b>Google Cloud Certifications</b><br /><br />
+      · Professional Machine Learning Engineer<br />
+      · Professional Cloud Developer<br />
+      · Generative AI Leader
+    </td>
+    <td width="56%" valign="top">
+      <b>Achievements &amp; Education</b><br /><br />
+      · <b>Winner (1/180)</b> — IBM Qiskit Fall Fest, 2024<br />
+      · <b>Technical Excellence (4/440)</b> — Silicon Labs Challenge, 2026<br />
+      · <b>Mahindra Ecole University</b> — B.Tech CSE, Top 10% (CGPA 7.8/10)
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+
+<div align="center">
+  <sub>Hyderabad, India &nbsp;·&nbsp; <a href="https://t-karthik-reddy.github.io/my-portfolio/">t-karthik-reddy.github.io/my-portfolio</a> &nbsp;·&nbsp; <a href="mailto:karthikreddytheepi@gmail.com">karthikreddytheepi@gmail.com</a></sub>
+</div>
